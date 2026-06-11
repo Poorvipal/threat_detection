@@ -1,0 +1,3 @@
+{"payload": "<script>alert('xss')</script>", "result": "XSS Attack"}
+{"payload": "' OR 1=1 --", "result": "SQL Injection"}
+{"payload": "Hello guys", "result": "Safe Input"}

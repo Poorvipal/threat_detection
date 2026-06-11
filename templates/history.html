@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>History</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Threat History</h1>
+
+<table>
+
+<tr>
+<th>Payload</th>
+<th>Result</th>
+</tr>
+
+{% for record in records %}
+
+<tr>
+
+<td>{{ record.payload }}</td>
+
+<td>{{ record.result }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">
+Back
+</a>
+
+</div>
+
+</body>
+
+</html>
